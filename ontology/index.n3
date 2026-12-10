@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/lophosaurus-boydii> a eco:HerpetofaunaSpecimen ;
+    dct:title "Boyd's forest dragon" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/lophosaurus-boydii#taxon> .
